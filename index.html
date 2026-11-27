@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adam Cytrynowski – IT Support &amp; Systems</title>
+<meta name="description" content="Portfolio of Adam Cytrynowski: IT support, systems administration and hardware repair experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<!--
+  HOW TO CUSTOMIZE
+  1. Edit text directly.
+  2. Each project/job block is a self-contained <article>. Copy one to add more.
+  3. Colors live in the :root variables below. Change them to retheme the whole page.
+  PUBLISH: save as index.html in a repo named <username>.github.io, then
+  Settings > Pages > Deploy from branch (main, / root).
+-->
+<style>
+:root{
+  --bg:#f6f7fc; --surface:#ffffff; --ink:#161a33; --muted:#5b6182; --line:#e1e4f2;
+  --indigo:#4f46e5; --teal:#0d9488; --coral:#e8505b; --amber:#d98a00;
+  --indigo-soft:#e9e8fd; --teal-soft:#d6f3ef; --coral-soft:#fde4e6; --amber-soft:#fcefd2;
+  --radius:14px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1124; --surface:#171b36; --ink:#eceefc; --muted:#a2a8cc; --line:#2a2f55;
+    --indigo:#8b85ff; --teal:#3fd0bf; --coral:#ff7b86; --amber:#f5b841;
+    --indigo-soft:#262a5c; --teal-soft:#123b3d; --coral-soft:#4a2230; --amber-soft:#443619;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1124; --surface:#171b36; --ink:#eceefc; --muted:#a2a8cc; --line:#2a2f55;
+  --indigo:#8b85ff; --teal:#3fd0bf; --coral:#ff7b86; --amber:#f5b841;
+  --indigo-soft:#262a5c; --teal-soft:#123b3d; --coral-soft:#4a2230; --amber-soft:#443619;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--indigo);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:72px 0}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;margin-bottom:12px}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:36px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+nav .logo{font:800 1.15rem "Bricolage Grotesque",sans-serif;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;padding:0;font-weight:500;font-size:.95rem}
+nav ul a{text-decoration:none;color:var(--muted)}
+nav ul a:hover{color:var(--indigo)}
+#theme{background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 14px;font:500 .85rem "Instrument Sans",sans-serif;cursor:pointer}
+@media(max-width:640px){nav ul{display:none}}
+
+/* hero */
+.hero{padding:88px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800}
+.hero h1 span{display:block;background:linear-gradient(90deg,var(--indigo),var(--teal) 55%,var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:48ch;margin:20px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--indigo);border-color:var(--indigo);color:#fff}
+:root[data-theme="dark"] .btn.primary{color:#0e1124}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.primary{color:#0e1124}}
+.blocks{display:grid;grid-template-columns:1fr 1fr;gap:12px;transform:rotate(-3deg)}
+.blocks div{border-radius:var(--radius);padding:20px;min-height:116px;display:flex;flex-direction:column;justify-content:flex-end}
+.blocks b{font:800 2rem "Bricolage Grotesque",sans-serif;line-height:1}
+.blocks small{font-size:.85rem;opacity:.85}
+.blocks .a{background:var(--indigo-soft);color:var(--indigo)}
+.blocks .b{background:var(--teal-soft);color:var(--teal);margin-top:24px}
+.blocks .c{background:var(--coral-soft);color:var(--coral)}
+.blocks .d{background:var(--amber-soft);color:var(--amber);margin-top:24px}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.blocks{transform:none;max-width:420px}}
+
+/* about */
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:40px}
+.about p+p{margin-top:14px}
+.facts{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;align-self:start}
+.facts dt{font-weight:600;font-size:.85rem;color:var(--muted)}
+.facts dd{margin:0 0 14px}
+.facts dd:last-child{margin:0}
+@media(max-width:800px){.about{grid-template-columns:1fr}}
+
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:12px}
+.card:nth-child(4n+1){--c:var(--indigo)}
+.card:nth-child(4n+2){--c:var(--teal)}
+.card:nth-child(4n+3){--c:var(--coral)}
+.card:nth-child(4n+4){--c:var(--amber)}
+.card h3{font-size:1.35rem}
+.card p{color:var(--muted);font-size:1rem}
+.card ul{padding-left:18px;color:var(--muted);font-size:.97rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tag{font-size:.8rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.links{display:flex;gap:16px;font-weight:600;font-size:.95rem}
+.links a{color:var(--c)}
+
+/* experience timeline */
+.timeline{border-left:3px solid var(--line);margin-left:8px;display:grid;gap:36px}
+.job{position:relative;padding-left:28px}
+.job::before{content:"";position:absolute;left:-11px;top:6px;width:19px;height:19px;border-radius:50%;background:var(--c);border:4px solid var(--bg)}
+.job:nth-child(4n+1){--c:var(--indigo)}
+.job:nth-child(4n+2){--c:var(--teal)}
+.job:nth-child(4n+3){--c:var(--coral)}
+.job:nth-child(4n+4){--c:var(--amber)}
+.job h3{font-size:1.3rem}
+.job .meta{color:var(--c);font-weight:600;margin:2px 0 10px}
+.job ul{padding-left:20px;color:var(--muted)}
+.job li+li{margin-top:6px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.skill{border-radius:var(--radius);padding:22px}
+.skill h3{font-size:1.1rem;margin-bottom:12px}
+.skill span{display:inline-block;margin:0 6px 8px 0;padding:3px 11px;border-radius:999px;background:var(--surface);font-size:.9rem;font-weight:500}
+.s1{background:var(--indigo-soft)}.s1 h3{color:var(--indigo)}
+.s2{background:var(--teal-soft)}.s2 h3{color:var(--teal)}
+.s3{background:var(--coral-soft)}.s3 h3{color:var(--coral)}
+.s4{background:var(--amber-soft)}.s4 h3{color:var(--amber)}
+
+/* contact */
+.contact{background:var(--ink);color:var(--bg);border-radius:24px;padding:48px;text-align:left}
+.contact p{opacity:.8;max-width:50ch;margin:8px 0 24px}
+.contact .btn{border-color:var(--bg);color:var(--bg)}
+.contact .btn.primary{background:var(--amber);border-color:var(--amber);color:#161a33}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Adam Cytrynowski</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#highlights">Highlights</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="theme" type="button" aria-label="Toggle light and dark theme">Theme</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Hi, I’m Adam Cytrynowski.<span>I keep people and systems running.</span></h1>
+      <p>IT professional with hands-on experience in desktop support, Windows administration, access management and hardware repair, backed by a computer engineering education. This page covers the detail a resume can’t.</p>
+      <div class="btns">
+        <a class="btn primary" href="#highlights">See my work</a>
+        <a class="btn" href="#experience">View experience</a>
+      </div>
+    </div>
+    <div class="blocks" aria-label="Highlights">
+      <div class="a"><b>11–20</b><small>support tickets resolved daily</small></div>
+      <div class="b"><b>3 yrs</b><small>as an IT Technician</small></div>
+      <div class="c"><b>2014</b><small>hands-on repair since</small></div>
+      <div class="d"><b>OSHA 30</b><small>certified</small></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <div class="about">
+      <div>
+        <p>I’m a detail-oriented IT professional who enjoys solving problems for the people who depend on their technology. I’ve managed user accounts, set up devices, supported VPN and collaboration tools, and rolled out point-of-sale systems.</p>
+        <p>My path started with repairing electronics and arcade equipment, then moved into IT support. That mix of hardware and software troubleshooting is what I bring to a team. I’m willing to relocate anywhere.</p>
+      </div>
+      <dl class="facts">
+        <dt>Based in</dt><dd>Randolph, MA</dd>
+        <dt>Education</dt><dd>B.S. Computer Engineering, UMass Amherst (Spring 2022)</dd>
+        <dt>Languages</dt><dd>English, Polish (fluent)</dd>
+        <dt>Work authorization</dt><dd>Authorized to work in the U.S.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="highlights">
+  <div class="wrap">
+    <h2>Work highlights</h2>
+    <p class="lead">What I’ve handled in my IT and technical roles.</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Access &amp; security</h3>
+        <p>Managed the full user account lifecycle at Tempus Unlimited.</p>
+        <ul>
+          <li>Created, changed, unlocked and disabled accounts in Active Directory</li>
+          <li>Supported DUO, Microsoft and Google authenticators</li>
+        </ul>
+        <div class="tags"><span class="tag">Active Directory</span><span class="tag">MFA</span><span class="tag">IAM</span></div>
+      </article>
+      <article class="card">
+        <h3>Remote &amp; desktop support</h3>
+        <p>Resolved 11–20 tickets a day for remote and on-site users.</p>
+        <ul>
+          <li>Tracked and documented requests in ManageEngine</li>
+          <li>Supported Mitel, Webex and VPN connections</li>
+        </ul>
+        <div class="tags"><span class="tag">ManageEngine</span><span class="tag">RDP</span><span class="tag">VPN</span></div>
+      </article>
+      <article class="card">
+        <h3>Device setup &amp; onboarding</h3>
+        <p>Prepared laptops and phones so new employees could start working on day one.</p>
+        <ul>
+          <li>Configured devices and authentication tools</li>
+          <li>Created ID badges and provisioned access</li>
+        </ul>
+        <div class="tags"><span class="tag">Provisioning</span><span class="tag">Windows</span><span class="tag">Mobile</span></div>
+      </article>
+      <article class="card">
+        <h3>POS system rollout</h3>
+        <p>Helped deploy point-of-sale systems and payment terminals across retail locations at Aurus.</p>
+        <ul>
+          <li>Installed proprietary software templates on each system</li>
+          <li>Worked an active ticket queue with help desks and store managers</li>
+        </ul>
+        <div class="tags"><span class="tag">POS</span><span class="tag">Payment terminals</span><span class="tag">Deployment</span></div>
+      </article>
+      <article class="card">
+        <h3>Electronics repair</h3>
+        <p>Diagnosed and repaired arcade equipment and electronics at Tricorp Amusements and Dave &amp; Buster’s.</p>
+        <ul>
+          <li>Board swapping, soldering, wiring and embedded systems</li>
+          <li>Phone and component-level repair</li>
+        </ul>
+        <div class="tags"><span class="tag">Soldering</span><span class="tag">Troubleshooting</span><span class="tag">Hardware</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">Technical roles in detail, most recent first.</p>
+    <div class="timeline">
+      <article class="job">
+        <h3>IT Technician, Tempus Unlimited</h3>
+        <div class="meta">March 2022 – March 2025 · Stoughton, MA</div>
+        <ul>
+          <li>Administered Windows environments and gave remote desktop support to resolve user issues.</li>
+          <li>Set up new laptops and phones and configured DUO, Microsoft and Google authenticators.</li>
+          <li>Unlocked, created and disabled accounts to support access management and security.</li>
+          <li>Supported Mitel, Webex and VPN, and documented requests in ManageEngine.</li>
+          <li>Created ID badges and supported day-to-day onboarding.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3>Depot Technician, Aurus Inc.</h3>
+        <div class="meta">December 2021 – March 2022 · Norwood, MA</div>
+        <ul>
+          <li>Assisted in the large-scale deployment of POS systems and payment terminals.</li>
+          <li>Monitored a ticket queue and coordinated with help desks and store managers.</li>
+          <li>Configured POS systems with proprietary software templates and supported deployments.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3>Technician, Dave &amp; Buster’s</h3>
+        <div class="meta">May 2016 – January 2017 · Braintree, MA</div>
+        <ul>
+          <li>Repaired arcade equipment, soldering and desoldering components.</li>
+          <li>Used C++ and Python knowledge for troubleshooting.</li>
+          <li>Used Circuit Maker and TraxMaker for documentation and design tasks.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3>Game Technician, Tricorp Amusements</h3>
+        <div class="meta">August 2014 – June 2016 · Norwood, MA</div>
+        <ul>
+          <li>Repaired arcade games by swapping and testing boards, running wires and setting up embedded systems and card readers.</li>
+          <li>Set up and installed game rooms at client sites, ensuring systems were operational.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3>Other roles</h3>
+        <div class="meta">Current and earlier</div>
+        <ul>
+          <li>Delivery Driver, KMA Delivery (September 2026 – Present)</li>
+          <li>Parking Attendant, The Kraft Group at Gillette Stadium (April 2026 – Present)</li>
+          <li>Sales Associate, V&amp;K Smoke Shop (2017 – 2018)</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="lead">Tools and technologies I’ve worked with, grouped by purpose.</p>
+    <div class="skills">
+      <div class="skill s1"><h3>IT support &amp; admin</h3><span>Active Directory</span><span>Windows Server</span><span>RDP</span><span>VPN</span><span>MFA</span><span>Azure AD</span><span>LAN</span></div>
+      <div class="skill s2"><h3>Ticketing &amp; tools</h3><span>ManageEngine</span><span>ServiceNow</span><span>Jira</span><span>Zendesk</span><span>TeamViewer</span><span>CrowdStrike Falcon</span></div>
+      <div class="skill s3"><h3>Cloud &amp; systems</h3><span>Microsoft Azure</span><span>AWS</span><span>Google Cloud</span><span>Linux/UNIX</span><span>macOS</span></div>
+      <div class="skill s4"><h3>Programming</h3><span>Python</span><span>C++</span><span>C#</span><span>PowerShell</span><span>SQL Server</span><span>HTML/CSS</span><span>JavaScript</span><span>Git</span></div>
+      <div class="skill s1"><h3>Hardware</h3><span>PC &amp; laptop repair</span><span>Mobile devices</span><span>POS systems</span><span>Soldering</span><span>Cabling</span><span>Multimeters</span></div>
+      <div class="skill s2"><h3>Engineering tools</h3><span>MATLAB</span><span>Simulink</span><span>Circuit Maker</span><span>TraxMaker</span><span>AutoCAD</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education &amp; certifications</h2>
+    <div class="grid" style="margin-top:28px">
+      <article class="card">
+        <h3>B.S. Computer Engineering</h3>
+        <p>University of Massachusetts Amherst, Amherst, MA<br>Completed Spring 2022</p>
+      </article>
+      <article class="card">
+        <h3>A.S. Computer Science</h3>
+        <p>Massasoit Community College, Brockton, MA</p>
+      </article>
+      <article class="card">
+        <h3>Electronics certificate</h3>
+        <p>Blue Hills Regional Vocational Technical School, Canton, MA</p>
+      </article>
+      <article class="card">
+        <h3>OSHA 30 &amp; OSHA 10</h3>
+        <p>Certified in workplace safety.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Let’s talk</h2>
+      <p>I’m open to IT support, systems administration and technician roles, and willing to relocate. Send me an email or connect on LinkedIn.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:adamcytrynowski@gmail.com">Email me</a>
+        <a class="btn" href="https://linkedin.com/in/adam-cytrynowski-90667677">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year">2026</span> Adam Cytrynowski. Built with HTML and CSS, hosted on GitHub Pages.</div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById("theme");
+  document.getElementById("year").textContent=new Date().getFullYear();
+  try{var saved=localStorage.getItem("theme");if(saved)root.setAttribute("data-theme",saved);}catch(e){}
+  btn.addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")==="dark"||(!root.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme: dark)").matches);
+    var next=dark?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
